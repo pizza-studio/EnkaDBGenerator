@@ -4779,6 +4779,36 @@
     },
     "WeaponType" : "WEAPON_SWORD_ONE_HAND"
   },
+  "10000147" : {
+    "Consts" : [
+      "UI_Talent_S_Danica_01",
+      "UI_Talent_S_Danica_02",
+      "UI_Talent_U_Danica_02",
+      "UI_Talent_S_Danica_03",
+      "UI_Talent_U_Danica_01",
+      "UI_Talent_S_Danica_04"
+    ],
+    "Element" : "Electric",
+    "NameTextMapHash" : 2044438002,
+    "ProudMap" : {
+      "11471" : 14731,
+      "11472" : 14732,
+      "11475" : 14739
+    },
+    "QualityType" : "QUALITY_ORANGE",
+    "SideIconName" : "UI_AvatarIcon_Side_Danica",
+    "SkillOrder" : [
+      11471,
+      11472,
+      11475
+    ],
+    "Skills" : {
+      "11471" : "Skill_A_04",
+      "11472" : "Skill_S_Danica_01",
+      "11475" : "Skill_E_Danica_01"
+    },
+    "WeaponType" : "WEAPON_CLAYMORE"
+  },
   "10000148" : {
     "Consts" : [
       "UI_Talent_S_Alyosha_01",
@@ -4808,6 +4838,36 @@
       "11485" : "Skill_E_Alyosha_01"
     },
     "WeaponType" : "WEAPON_POLE"
+  },
+  "10000149" : {
+    "Consts" : [
+      "UI_Talent_S_Anastasya_01",
+      "UI_Talent_S_Anastasya_02",
+      "UI_Talent_U_Anastasya_01",
+      "UI_Talent_S_Anastasya_03",
+      "UI_Talent_U_Anastasya_02",
+      "UI_Talent_S_Anastasya_04"
+    ],
+    "Element" : "Ice",
+    "NameTextMapHash" : 618784050,
+    "ProudMap" : {
+      "11491" : 14931,
+      "11492" : 14932,
+      "11495" : 14939
+    },
+    "QualityType" : "QUALITY_ORANGE",
+    "SideIconName" : "UI_AvatarIcon_Side_Anastasya",
+    "SkillOrder" : [
+      11491,
+      11492,
+      11495
+    ],
+    "Skills" : {
+      "11491" : "Skill_A_02",
+      "11492" : "Skill_S_Anastasya_01",
+      "11495" : "Skill_E_Anastasya_01"
+    },
+    "WeaponType" : "WEAPON_BOW"
   },
   "10000150" : {
     "Consts" : [
