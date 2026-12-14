@@ -892,5 +892,14 @@
   },
   "210303" : {
     "icon" : "UI_NameCardPic_Bp54_P"
+  },
+  "210304" : {
+    "icon" : "UI_NameCardPic_Anastasya_P"
+  },
+  "210305" : {
+    "icon" : "UI_NameCardPic_Danica_P"
+  },
+  "210306" : {
+    "icon" : "UI_NameCardPic_Bp55_P"
   }
 }
