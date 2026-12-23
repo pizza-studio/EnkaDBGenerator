@@ -200,6 +200,12 @@
   "200166" : {
     "Icon" : "SpriteOutput/AvatarRoundIcon/Series/200166.png"
   },
+  "200167" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/200167.png"
+  },
+  "200168" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/200168.png"
+  },
   "201001" : {
     "Icon" : "SpriteOutput/AvatarRoundIcon/Avatar/1001.png"
   },
@@ -467,6 +473,12 @@
   "201513" : {
     "Icon" : "SpriteOutput/AvatarRoundIcon/Avatar/1513.png"
   },
+  "201514" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Avatar/1514.png"
+  },
+  "201515" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Avatar/1515.png"
+  },
   "202001" : {
     "Icon" : "SpriteOutput/AvatarRoundIcon/Series/202001.png"
   },
@@ -643,6 +655,27 @@
   },
   "202064" : {
     "Icon" : "SpriteOutput/AvatarRoundIcon/AvatarSkin/1151101.png"
+  },
+  "202068" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/AvatarSkin/1150201.png"
+  },
+  "203001" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/203001.png"
+  },
+  "203002" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/203002.png"
+  },
+  "203003" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/203003.png"
+  },
+  "203004" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/203004.png"
+  },
+  "203005" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/203005.png"
+  },
+  "203006" : {
+    "Icon" : "SpriteOutput/AvatarRoundIcon/Series/203006.png"
   },
   "208001" : {
     "Icon" : "SpriteOutput/AvatarRoundIcon/Avatar/8001.png"
