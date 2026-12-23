@@ -7207,6 +7207,150 @@
     "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1513_Elation.png",
     "PointType" : 4
   },
+  "1514001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Normal.png",
+    "PointType" : 2
+  },
+  "1514002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_BP.png",
+    "PointType" : 2
+  },
+  "1514003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Ultra.png",
+    "PointType" : 2
+  },
+  "1514004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Passive.png",
+    "PointType" : 2
+  },
+  "1514007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Maze.png",
+    "PointType" : 2
+  },
+  "1514101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1514102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1514103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1514201" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514202" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1514203" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1514205" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514206" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1514207" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1514208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1514209" : {
+    "IconPath" : "SpriteOutput/UI/IconIceAddedRatio.png",
+    "PointType" : 1
+  },
+  "1514210" : {
+    "IconPath" : "SpriteOutput/UI/IconCriticalChance.png",
+    "PointType" : 1
+  },
+  "1515001" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Normal.png",
+    "PointType" : 2
+  },
+  "1515002" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_BP.png",
+    "PointType" : 2
+  },
+  "1515003" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Ultra.png",
+    "PointType" : 2
+  },
+  "1515004" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Passive.png",
+    "PointType" : 2
+  },
+  "1515007" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Maze.png",
+    "PointType" : 2
+  },
+  "1515101" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_SkillTree1.png",
+    "PointType" : 3
+  },
+  "1515102" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_SkillTree2.png",
+    "PointType" : 3
+  },
+  "1515103" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_SkillTree3.png",
+    "PointType" : 3
+  },
+  "1515201" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515202" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1515203" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515204" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1515205" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515206" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1515207" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
+  "1515208" : {
+    "IconPath" : "SpriteOutput/UI/IconSpeed.png",
+    "PointType" : 1
+  },
+  "1515209" : {
+    "IconPath" : "SpriteOutput/UI/IconAttack.png",
+    "PointType" : 1
+  },
+  "1515210" : {
+    "IconPath" : "SpriteOutput/UI/IconQuantumAddedRatio.png",
+    "PointType" : 1
+  },
   "8001001" : {
     "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8001_Normal.png",
     "PointType" : 2

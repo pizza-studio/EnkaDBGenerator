@@ -7654,6 +7654,178 @@
         "SpeedBase" : 107
       }
     },
+    "1514" : {
+      "0" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 102.96,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 72.6,
+        "HPAdd" : 8.184,
+        "HPBase" : 163.68,
+        "SpeedBase" : 96
+      },
+      "1" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 144.144,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 101.64,
+        "HPAdd" : 8.184,
+        "HPBase" : 229.152,
+        "SpeedBase" : 96
+      },
+      "2" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 185.328,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 130.68,
+        "HPAdd" : 8.184,
+        "HPBase" : 294.624,
+        "SpeedBase" : 96
+      },
+      "3" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 226.512,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 159.72,
+        "HPAdd" : 8.184,
+        "HPBase" : 360.096,
+        "SpeedBase" : 96
+      },
+      "4" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 267.696,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 188.76,
+        "HPAdd" : 8.184,
+        "HPBase" : 425.568,
+        "SpeedBase" : 96
+      },
+      "5" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 308.88,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 217.8,
+        "HPAdd" : 8.184,
+        "HPBase" : 491.04,
+        "SpeedBase" : 96
+      },
+      "6" : {
+        "AttackAdd" : 5.148,
+        "AttackBase" : 350.064,
+        "BaseAggro" : 125,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.63,
+        "DefenceBase" : 246.84,
+        "HPAdd" : 8.184,
+        "HPBase" : 556.512,
+        "SpeedBase" : 96
+      }
+    },
+    "1515" : {
+      "0" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 89.76,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 62.7,
+        "HPAdd" : 8.448,
+        "HPBase" : 168.96,
+        "SpeedBase" : 99
+      },
+      "1" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 125.664,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 87.78,
+        "HPAdd" : 8.448,
+        "HPBase" : 236.544,
+        "SpeedBase" : 99
+      },
+      "2" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 161.568,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 112.86,
+        "HPAdd" : 8.448,
+        "HPBase" : 304.128,
+        "SpeedBase" : 99
+      },
+      "3" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 197.472,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 137.94,
+        "HPAdd" : 8.448,
+        "HPBase" : 371.712,
+        "SpeedBase" : 99
+      },
+      "4" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 233.376,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 163.02,
+        "HPAdd" : 8.448,
+        "HPBase" : 439.296,
+        "SpeedBase" : 99
+      },
+      "5" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 269.28,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 188.1,
+        "HPAdd" : 8.448,
+        "HPBase" : 506.88,
+        "SpeedBase" : 99
+      },
+      "6" : {
+        "AttackAdd" : 4.488,
+        "AttackBase" : 305.184,
+        "BaseAggro" : 100,
+        "CriticalChance" : 0.05,
+        "CriticalDamage" : 0.5,
+        "DefenceAdd" : 3.135,
+        "DefenceBase" : 213.18,
+        "HPAdd" : 8.448,
+        "HPBase" : 574.464,
+        "SpeedBase" : 99
+      }
+    },
     "8001" : {
       "0" : {
         "AttackAdd" : 4.224,
@@ -30343,6 +30515,146 @@
       "1" : {
         "props" : {
           "CriticalChanceBase" : 0.053
+        }
+      }
+    },
+    "1514201" : {
+      "1" : {
+        "props" : {
+          "CriticalChanceBase" : 0.026999999
+        }
+      }
+    },
+    "1514202" : {
+      "1" : {
+        "props" : {
+          "IceAddedRatio" : 0.032
+        }
+      }
+    },
+    "1514203" : {
+      "1" : {
+        "props" : {
+          "CriticalChanceBase" : 0.026999999
+        }
+      }
+    },
+    "1514204" : {
+      "1" : {
+        "props" : {
+          "SpeedDelta" : 2
+        }
+      }
+    },
+    "1514205" : {
+      "1" : {
+        "props" : {
+          "CriticalChanceBase" : 0.04
+        }
+      }
+    },
+    "1514206" : {
+      "1" : {
+        "props" : {
+          "IceAddedRatio" : 0.048
+        }
+      }
+    },
+    "1514207" : {
+      "1" : {
+        "props" : {
+          "CriticalChanceBase" : 0.04
+        }
+      }
+    },
+    "1514208" : {
+      "1" : {
+        "props" : {
+          "SpeedDelta" : 3
+        }
+      }
+    },
+    "1514209" : {
+      "1" : {
+        "props" : {
+          "IceAddedRatio" : 0.064
+        }
+      }
+    },
+    "1514210" : {
+      "1" : {
+        "props" : {
+          "CriticalChanceBase" : 0.053
+        }
+      }
+    },
+    "1515201" : {
+      "1" : {
+        "props" : {
+          "QuantumAddedRatio" : 0.032
+        }
+      }
+    },
+    "1515202" : {
+      "1" : {
+        "props" : {
+          "AttackAddedRatio" : 0.04
+        }
+      }
+    },
+    "1515203" : {
+      "1" : {
+        "props" : {
+          "QuantumAddedRatio" : 0.032
+        }
+      }
+    },
+    "1515204" : {
+      "1" : {
+        "props" : {
+          "SpeedDelta" : 2
+        }
+      }
+    },
+    "1515205" : {
+      "1" : {
+        "props" : {
+          "QuantumAddedRatio" : 0.048
+        }
+      }
+    },
+    "1515206" : {
+      "1" : {
+        "props" : {
+          "AttackAddedRatio" : 0.06
+        }
+      }
+    },
+    "1515207" : {
+      "1" : {
+        "props" : {
+          "QuantumAddedRatio" : 0.048
+        }
+      }
+    },
+    "1515208" : {
+      "1" : {
+        "props" : {
+          "SpeedDelta" : 3
+        }
+      }
+    },
+    "1515209" : {
+      "1" : {
+        "props" : {
+          "AttackAddedRatio" : 0.08
+        }
+      }
+    },
+    "1515210" : {
+      "1" : {
+        "props" : {
+          "QuantumAddedRatio" : 0.064
         }
       }
     },
