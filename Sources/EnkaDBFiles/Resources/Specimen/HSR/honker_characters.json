@@ -2751,6 +2751,75 @@
       151329
     ]
   },
+  "1514" : {
+    "ActionAvatarHeadIconPath" : "SpriteOutput/AvatarIconTeam/1514B.png",
+    "AvatarBaseType" : "Warrior",
+    "AvatarCutinFrontImgPath" : "SpriteOutput/AvatarDrawCard/1514.png",
+    "AvatarFullName" : {
+      "Hash" : "11463240297445757031"
+    },
+    "AvatarName" : {
+      "Hash" : "1369939012938068405"
+    },
+    "AvatarSideIconPath" : "SpriteOutput/AvatarRoundIcon/1514.png",
+    "Element" : "Ice",
+    "RankIDList" : [
+      151401,
+      151402,
+      151403,
+      151404,
+      151405,
+      151406
+    ],
+    "Rarity" : 5,
+    "SkillList" : [
+      151401,
+      151402,
+      151403,
+      151404,
+      151405,
+      151406,
+      151407,
+      151408,
+      151410,
+      151412,
+      151418
+    ]
+  },
+  "1515" : {
+    "ActionAvatarHeadIconPath" : "SpriteOutput/AvatarIconTeam/1515B.png",
+    "AvatarBaseType" : "Shaman",
+    "AvatarCutinFrontImgPath" : "SpriteOutput/AvatarDrawCard/1515.png",
+    "AvatarFullName" : {
+      "Hash" : "11109820419527466411"
+    },
+    "AvatarName" : {
+      "Hash" : "8613438468391436131"
+    },
+    "AvatarSideIconPath" : "SpriteOutput/AvatarRoundIcon/1515.png",
+    "Element" : "Quantum",
+    "RankIDList" : [
+      151501,
+      151502,
+      151503,
+      151504,
+      151505,
+      151506
+    ],
+    "Rarity" : 5,
+    "SkillList" : [
+      151501,
+      151502,
+      151503,
+      151504,
+      151505,
+      151506,
+      151507,
+      151508,
+      151510,
+      151512
+    ]
+  },
   "8001" : {
     "ActionAvatarHeadIconPath" : "SpriteOutput/AvatarIconTeam/8001B.png",
     "AvatarBaseType" : "Warrior",

@@ -1319,6 +1319,22 @@
     "ImagePath" : "SpriteOutput/LightConeFigures/23065.png",
     "Rarity" : 5
   },
+  "23066" : {
+    "AvatarBaseType" : "Warrior",
+    "EquipmentName" : {
+      "Hash" : "10630967929994429419"
+    },
+    "ImagePath" : "SpriteOutput/LightConeFigures/23066.png",
+    "Rarity" : 5
+  },
+  "23067" : {
+    "AvatarBaseType" : "Shaman",
+    "EquipmentName" : {
+      "Hash" : "13582258609589799684"
+    },
+    "ImagePath" : "SpriteOutput/LightConeFigures/23067.png",
+    "Rarity" : 5
+  },
   "24000" : {
     "AvatarBaseType" : "Warrior",
     "EquipmentName" : {

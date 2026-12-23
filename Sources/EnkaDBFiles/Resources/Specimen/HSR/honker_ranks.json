@@ -3881,6 +3881,91 @@
 
     }
   },
+  "151401" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Rank1.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151402" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Rank2.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151403" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_BP.png",
+    "SkillAddLevelList" : {
+      "151402" : 2,
+      "151404" : 2,
+      "151405" : 2
+    }
+  },
+  "151404" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Rank4.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151405" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Ultra.png",
+    "SkillAddLevelList" : {
+      "151401" : 1,
+      "151403" : 2,
+      "151408" : 1,
+      "151410" : 1,
+      "151412" : 1,
+      "151418" : 1
+    }
+  },
+  "151406" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1514_Rank6.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151501" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Rank1.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151502" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Rank2.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151503" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_BP.png",
+    "SkillAddLevelList" : {
+      "151502" : 2,
+      "151504" : 2,
+      "151505" : 2
+    }
+  },
+  "151504" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Rank4.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
+  "151505" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Ultra.png",
+    "SkillAddLevelList" : {
+      "151501" : 1,
+      "151503" : 2,
+      "151508" : 1,
+      "151510" : 1,
+      "151512" : 1
+    }
+  },
+  "151506" : {
+    "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_1515_Rank6.png",
+    "SkillAddLevelList" : {
+
+    }
+  },
   "800101" : {
     "IconPath" : "SpriteOutput/SkillIcons/SkillIcon_8001_Rank1.png",
     "SkillAddLevelList" : {

@@ -1087,6 +1087,38 @@
     "SubAffixGroup" : 2,
     "Type" : "FOOT"
   },
+  "31351" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_1.png",
+    "MainAffixGroup" : 21,
+    "Rarity" : 2,
+    "SetID" : 135,
+    "SubAffixGroup" : 2,
+    "Type" : "HEAD"
+  },
+  "31352" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_2.png",
+    "MainAffixGroup" : 22,
+    "Rarity" : 2,
+    "SetID" : 135,
+    "SubAffixGroup" : 2,
+    "Type" : "HAND"
+  },
+  "31353" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_3.png",
+    "MainAffixGroup" : 23,
+    "Rarity" : 2,
+    "SetID" : 135,
+    "SubAffixGroup" : 2,
+    "Type" : "BODY"
+  },
+  "31354" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_4.png",
+    "MainAffixGroup" : 24,
+    "Rarity" : 2,
+    "SetID" : 135,
+    "SubAffixGroup" : 2,
+    "Type" : "FOOT"
+  },
   "33015" : {
     "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_301_5.png",
     "MainAffixGroup" : 25,
@@ -2655,6 +2687,38 @@
     "SubAffixGroup" : 3,
     "Type" : "FOOT"
   },
+  "41351" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_1.png",
+    "MainAffixGroup" : 31,
+    "Rarity" : 3,
+    "SetID" : 135,
+    "SubAffixGroup" : 3,
+    "Type" : "HEAD"
+  },
+  "41352" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_2.png",
+    "MainAffixGroup" : 32,
+    "Rarity" : 3,
+    "SetID" : 135,
+    "SubAffixGroup" : 3,
+    "Type" : "HAND"
+  },
+  "41353" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_3.png",
+    "MainAffixGroup" : 33,
+    "Rarity" : 3,
+    "SetID" : 135,
+    "SubAffixGroup" : 3,
+    "Type" : "BODY"
+  },
+  "41354" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_4.png",
+    "MainAffixGroup" : 34,
+    "Rarity" : 3,
+    "SetID" : 135,
+    "SubAffixGroup" : 3,
+    "Type" : "FOOT"
+  },
   "43015" : {
     "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_301_5.png",
     "MainAffixGroup" : 35,
@@ -4220,6 +4284,38 @@
     "MainAffixGroup" : 44,
     "Rarity" : 4,
     "SetID" : 134,
+    "SubAffixGroup" : 4,
+    "Type" : "FOOT"
+  },
+  "51351" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_1.png",
+    "MainAffixGroup" : 41,
+    "Rarity" : 4,
+    "SetID" : 135,
+    "SubAffixGroup" : 4,
+    "Type" : "HEAD"
+  },
+  "51352" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_2.png",
+    "MainAffixGroup" : 42,
+    "Rarity" : 4,
+    "SetID" : 135,
+    "SubAffixGroup" : 4,
+    "Type" : "HAND"
+  },
+  "51353" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_3.png",
+    "MainAffixGroup" : 43,
+    "Rarity" : 4,
+    "SetID" : 135,
+    "SubAffixGroup" : 4,
+    "Type" : "BODY"
+  },
+  "51354" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_4.png",
+    "MainAffixGroup" : 44,
+    "Rarity" : 4,
+    "SetID" : 135,
     "SubAffixGroup" : 4,
     "Type" : "FOOT"
   },
@@ -5836,6 +5932,38 @@
     "MainAffixGroup" : 54,
     "Rarity" : 5,
     "SetID" : 134,
+    "SubAffixGroup" : 5,
+    "Type" : "FOOT"
+  },
+  "61351" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_1.png",
+    "MainAffixGroup" : 51,
+    "Rarity" : 5,
+    "SetID" : 135,
+    "SubAffixGroup" : 5,
+    "Type" : "HEAD"
+  },
+  "61352" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_2.png",
+    "MainAffixGroup" : 52,
+    "Rarity" : 5,
+    "SetID" : 135,
+    "SubAffixGroup" : 5,
+    "Type" : "HAND"
+  },
+  "61353" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_3.png",
+    "MainAffixGroup" : 53,
+    "Rarity" : 5,
+    "SetID" : 135,
+    "SubAffixGroup" : 5,
+    "Type" : "BODY"
+  },
+  "61354" : {
+    "Icon" : "SpriteOutput/ItemIcon/RelicIcons/IconRelic_135_4.png",
+    "MainAffixGroup" : 54,
+    "Rarity" : 5,
+    "SetID" : 135,
     "SubAffixGroup" : 5,
     "Type" : "FOOT"
   },

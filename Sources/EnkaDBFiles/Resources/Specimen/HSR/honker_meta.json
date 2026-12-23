@@ -18086,6 +18086,122 @@
         "HPAdd" : 6.48
       }
     },
+    "23066" : {
+      "0" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 26.4,
+        "BaseDefence" : 24,
+        "BaseHP" : 43.2,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "1" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 58.08,
+        "BaseDefence" : 52.8,
+        "BaseHP" : 95.04,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "2" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 100.32,
+        "BaseDefence" : 91.2,
+        "BaseHP" : 164.16,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "3" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 142.56,
+        "BaseDefence" : 129.6,
+        "BaseHP" : 233.28,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "4" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 184.8,
+        "BaseDefence" : 168,
+        "BaseHP" : 302.4,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "5" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 227.04,
+        "BaseDefence" : 206.4,
+        "BaseHP" : 371.52,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "6" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 269.28,
+        "BaseDefence" : 244.8,
+        "BaseHP" : 440.64,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      }
+    },
+    "23067" : {
+      "0" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 26.4,
+        "BaseDefence" : 24,
+        "BaseHP" : 43.2,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "1" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 58.08,
+        "BaseDefence" : 52.8,
+        "BaseHP" : 95.04,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "2" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 100.32,
+        "BaseDefence" : 91.2,
+        "BaseHP" : 164.16,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "3" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 142.56,
+        "BaseDefence" : 129.6,
+        "BaseHP" : 233.28,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "4" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 184.8,
+        "BaseDefence" : 168,
+        "BaseHP" : 302.4,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "5" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 227.04,
+        "BaseDefence" : 206.4,
+        "BaseHP" : 371.52,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      },
+      "6" : {
+        "AttackAdd" : 3.96,
+        "BaseAttack" : 269.28,
+        "BaseDefence" : 244.8,
+        "BaseHP" : 440.64,
+        "DefenceAdd" : 3.6,
+        "HPAdd" : 6.48
+      }
+    },
     "24000" : {
       "0" : {
         "AttackAdd" : 3.6,
@@ -21548,6 +21664,65 @@
         }
       }
     },
+    "23066" : {
+      "1" : {
+        "props" : {
+          "CriticalDamageBase" : 0.24,
+          "SPRatioBase" : 0.12
+        }
+      },
+      "2" : {
+        "props" : {
+          "CriticalDamageBase" : 0.28,
+          "SPRatioBase" : 0.14
+        }
+      },
+      "3" : {
+        "props" : {
+          "CriticalDamageBase" : 0.32,
+          "SPRatioBase" : 0.16
+        }
+      },
+      "4" : {
+        "props" : {
+          "CriticalDamageBase" : 0.36,
+          "SPRatioBase" : 0.18
+        }
+      },
+      "5" : {
+        "props" : {
+          "CriticalDamageBase" : 0.4,
+          "SPRatioBase" : 0.2
+        }
+      }
+    },
+    "23067" : {
+      "1" : {
+        "props" : {
+          "AttackAddedRatio" : 0.36
+        }
+      },
+      "2" : {
+        "props" : {
+          "AttackAddedRatio" : 0.45
+        }
+      },
+      "3" : {
+        "props" : {
+          "AttackAddedRatio" : 0.54
+        }
+      },
+      "4" : {
+        "props" : {
+          "AttackAddedRatio" : 0.63
+        }
+      },
+      "5" : {
+        "props" : {
+          "AttackAddedRatio" : 0.72
+        }
+      }
+    },
     "24001" : {
       "1" : {
         "props" : {
@@ -22758,6 +22933,18 @@
         "2" : {
           "props" : {
             "CriticalDamageBase" : 0.16
+          }
+        },
+        "4" : {
+          "props" : {
+
+          }
+        }
+      },
+      "135" : {
+        "2" : {
+          "props" : {
+
           }
         },
         "4" : {
